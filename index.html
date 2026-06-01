@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeelan I | Full Stack & AI Enthusiast</title>
+    <meta name="description" content="Portfolio of Zeelan I - Full Stack Developer and AI Enthusiast building scalable web systems.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Space+Grotesk:wght@300;500;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #050505;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        .font-heading { font-family: 'Space Grotesk', sans-serif; }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        /* Neon Accents */
+        .text-glow { text-shadow: 0 0 10px rgba(59, 130, 246, 0.5); }
+        .bg-gradient-tech { background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%); }
+        
+        .cursor-glow {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, rgba(0,0,0,0) 70%);
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Animations */
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+        .typewriter {
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 3px solid #3b82f6;
+            animation: typing 3s steps(40, end), blink-caret .75s step-end infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-anim { animation: float 6s ease-in-out infinite; }
+
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 4px;
+            background: linear-gradient(to right, #3b82f6, #8b5cf6);
+            z-index: 100;
+            width: 0%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="scroll-progress" id="progressBar"></div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <nav class="fixed w-full z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center glass rounded-2xl px-6 py-3">
+            <div class="text-2xl font-bold font-heading bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+                ZEELAN.I
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="nav-link hover:text-blue-400 transition">About</a>
+                <a href="#skills" class="nav-link hover:text-blue-400 transition">Skills</a>
+                <a href="#projects" class="nav-link hover:text-blue-400 transition">Projects</a>
+                <a href="#certifications" class="nav-link hover:text-blue-400 transition">Certifications</a>
+                <a href="#contact" class="px-4 py-2 bg-blue-600 rounded-lg hover:bg-blue-700 transition">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center pt-20 px-6 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div data-aos="fade-right">
+                <h2 class="text-blue-400 font-medium mb-4 tracking-widest uppercase">Full Stack Developer | AI & Data Enthusiast</h2>
+                <h1 class="text-5xl md:text-7xl font-bold font-heading mb-6">
+                    Turning Complex Data into <span class="text-glow text-blue-500">Intelligent Solutions.</span>
+                </h1>
+                <div class="h-8 mb-8">
+                    <p id="typewriter-text" class="text-xl text-gray-400 font-light italic"></p>
+                </div>
+                
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="px-8 py-3 bg-blue-600 rounded-full font-semibold hover:scale-105 transition transform flex items-center">
+                        <i data-lucide="rocket" class="mr-2 w-5"></i> View Projects
+                    </a>
+                
+                    <a href="https://drive.google.com/file/d/11EURMHOST_x0IJfH3tJX9MkO8dWr6aXy/view" target="_blank" rel="noreferrer" class="px-8 py-3 glass rounded-full font-semibold hover:bg-white/10 transition flex items-center border border-white/20">
+                        <i data-lucide="eye" class="mr-2 w-5"></i> View Resume
+                    </a>
+                    
+                    <a href="https://drive.google.com/uc?export=download&id=11EURMHOST_x0IJfH3tJX9MkO8dWr6aXy" target="_blank" rel="noreferrer noopener" class="px-8 py-3 glass rounded-full font-semibold hover:bg-white/10 transition flex items-center border border-white/20">
+                        <i data-lucide="download" class="mr-2 w-5"></i> Download Resume
+                    </a>
+                    
+                    <a href="https://github.com/Zeelan18" target="_blank" rel="noreferrer noopener" class="px-8 py-3 glass rounded-full font-semibold hover:bg-white/10 transition flex items-center border border-white/20">
+                        <i data-lucide="github" class="mr-2 w-5"></i> GitHub
+                    </a>
+                    
+                    <a href="https://www.linkedin.com/in/zeelan18" target="_blank" rel="noreferrer noopener" class="px-8 py-3 glass rounded-full font-semibold hover:bg-white/10 transition flex items-center border border-white/20">
+                        <i data-lucide="linkedin" class="mr-2 w-5"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative" data-aos="zoom-in">
+                <div class="absolute -inset-4 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full blur-3xl opacity-20 float-anim"></div>
+                <img src="https://www.image2url.com/r2/default/images/1777380425247-b639c331-d952-421c-88ea-b178e7778d8a.png" 
+                     alt="Zeelan I" 
+                     class="relative z-10 w-72 h-72 md:w-96 md:h-96 object-cover rounded-3xl border-2 border-white/10 mx-auto shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 bg-[#080808]">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold font-heading mb-12 text-center" data-aos="fade-up">Why Hire Me?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-8 rounded-2xl hover:border-blue-500/50 transition group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:bg-blue-500 transition">
+                        <i data-lucide="layers" class="text-blue-400 group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Scalable Systems</h3>
+                    <p class="text-gray-400">Architecting robust Full Stack applications using React, Node.js, and REST APIs for seamless user experiences.</p>
+                </div>
+                <div class="glass p-8 rounded-2xl hover:border-purple-500/50 transition group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:bg-purple-500 transition">
+                        <i data-lucide="bot" class="text-purple-400 group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">AI + Automation</h3>
+                    <p class="text-gray-400">Building intelligent NLP and Machine Learning systems that automate workflows and drive efficiency.</p>
+                </div>
+                <div class="glass p-8 rounded-2xl hover:border-cyan-500/50 transition group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-cyan-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cyan-500 transition">
+                        <i data-lucide="bar-chart-3" class="text-cyan-400 group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Data Storyteller</h3>
+                    <p class="text-gray-400">Proven track record of analyzing 150K+ data records to extract actionable business insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gradient-to-b from-[#080808] to-black">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div data-aos="counter">
+                <div class="text-4xl font-bold text-blue-500 font-heading">150K+</div>
+                <div class="text-gray-500 text-sm mt-2">Records Analyzed</div>
+            </div>
+            <div data-aos="counter">
+                <div class="text-4xl font-bold text-purple-500 font-heading">10+</div>
+                <div class="text-gray-500 text-sm mt-2">Systems Monitored</div>
+            </div>
+            <div data-aos="counter">
+                <div class="text-4xl font-bold text-cyan-500 font-heading">30%</div>
+                <div class="text-gray-500 text-sm mt-2">Wait Time Reduced</div>
+            </div>
+            <div data-aos="counter">
+                <div class="text-4xl font-bold text-pink-500 font-heading">8.84</div>
+                <div class="text-gray-500 text-sm mt-2">B.E. CGPA</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="py-24 px-6 bg-[#080808]">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold font-heading mb-10 text-center" data-aos="fade-up">Certifications & Credentials</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <a href="https://drive.google.com/file/d/1dylkNHev7OoQQ5HoPszBcFQ4pLqwSyqI/view" target="_blank" rel="noreferrer" class="glass p-6 rounded-3xl transition hover:-translate-y-1 hover:border-blue-500/40">
+                    <h3 class="text-xl font-bold mb-2">React.js Certification</h3>
+                    <p class="text-gray-400 text-sm">Verified React expertise with practical frontend development and component architecture.</p>
+                </a>
+                <a href="https://drive.google.com/file/d/1oCYlZgjnWTGtGgtYsq1VHbMc3WARhAC1/view" target="_blank" rel="noreferrer" class="glass p-6 rounded-3xl transition hover:-translate-y-1 hover:border-purple-500/40">
+                    <h3 class="text-xl font-bold mb-2">Node.js (IBM)</h3>
+                    <p class="text-gray-400 text-sm">Demonstrated full-stack backend skills with Node.js, Express, and API integration.</p>
+                </a>
+                <a href="https://drive.google.com/file/d/1Tq1TM0xZqWnJlw8wfDGZgkQARjg8Cci_/view" target="_blank" rel="noreferrer" class="glass p-6 rounded-3xl transition hover:-translate-y-1 hover:border-cyan-500/40">
+                    <h3 class="text-xl font-bold mb-2">AI Certification (Infosys)</h3>
+                    <p class="text-gray-400 text-sm">Certified in AI fundamentals, model development, and data-driven automation.</p>
+                </a>
+                <a href="https://www.credly.com/badges/9da7a38d-1e65-48d5-8219-eb304209701a/linked_in" target="_blank" rel="noreferrer" class="glass p-6 rounded-3xl transition hover:-translate-y-1 hover:border-green-500/40">
+                    <h3 class="text-xl font-bold mb-2">MongoDB Certification</h3>
+                    <p class="text-gray-400 text-sm">Validated proficiency with document databases, schema design, and performance tuning.</p>
+                </a>
+                <a href="https://drive.google.com/file/d/1zoc33gLK7cH3d7-ct24-fw11PG3LR_lq/view" target="_blank" rel="noreferrer" class="glass p-6 rounded-3xl transition hover:-translate-y-1 hover:border-pink-500/40">
+                    <h3 class="text-xl font-bold mb-2">Tata Cybersecurity</h3>
+                    <p class="text-gray-400 text-sm">Security training in threat protection, secure design, and enterprise cybersecurity practice.</p>
+                </a>
+                <a href="https://drive.google.com/file/d/11EURMHOST_x0IJfH3tJX9MkO8dWr6aXy/view" target="_blank" rel="noreferrer" class="glass p-6 rounded-3xl transition hover:-translate-y-1 hover:border-white/30">
+                    <h3 class="text-xl font-bold mb-2">Resume</h3>
+                    <p class="text-gray-400 text-sm">View the full resume with experience, education, and project highlights for recruiter review.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-[#080808]">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold font-heading mb-16 text-center">Professional Journey</h2>
+            <div class="relative border-l-2 border-blue-500/30 ml-4">
+                <div class="mb-12 ml-8 relative" data-aos="fade-left">
+                    <div class="absolute -left-[41px] top-1 w-5 h-5 bg-blue-500 rounded-full border-4 border-[#080808]"></div>
+                    <div class="flex justify-between items-center flex-wrap gap-2">
+                        <h3 class="text-xl font-bold text-white">IBM Cognos Analytics Intern</h3>
+                        <span class="text-sm px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full border border-blue-500/20">Mar – Apr 2026</span>
+                    </div>
+                    <p class="text-gray-400 mt-4 leading-relaxed">
+                        • Analyzed 150K+ records to identify user behavior trends.<br>
+                        • Created interactive KPI dashboards for high-level decision making.<br>
+                        • Delivered actionable insights reducing operational overhead.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold font-heading">Featured Projects</h2>
+                    <p class="text-gray-400 mt-2">Real-world solutions built with precision.</p>
+                </div>
+                <a href="https://github.com/Zeelan18" class="text-blue-400 hover:underline">View All GitHub →</a>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass rounded-3xl overflow-hidden group" data-aos="fade-up">
+                    <div class="h-64 bg-gradient-to-br from-blue-900/40 to-black relative flex items-center justify-center">
+                        <i data-lucide="database" class="w-20 h-20 text-blue-500/20 group-hover:scale-110 transition duration-500"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3">Knowledge Hub Analytics</h3>
+                        <p class="text-gray-400 mb-6 text-sm">A multi-branch library dashboard with KPI tracking and automated resource management.</p>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/Zeelan18/IBM-knowledgehub-Project" target="_blank" rel="noreferrer noopener" class="p-2 glass rounded-lg hover:bg-white/10 transition"><i data-lucide="github" class="w-5"></i></a>
+                            <a href="https://github.com/Zeelan18/IBM-knowledgehub-Project" target="_blank" rel="noreferrer noopener" class="px-4 py-2 bg-blue-600 rounded-lg text-sm font-semibold hover:bg-blue-500 transition">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass rounded-3xl overflow-hidden group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-64 bg-gradient-to-br from-purple-900/40 to-black relative flex items-center justify-center">
+                        <i data-lucide="zap" class="w-20 h-20 text-purple-500/20 group-hover:scale-110 transition duration-500"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3">Eco Volt AI</h3>
+                        <p class="text-gray-400 mb-6 text-sm">Smart microgrid system using AI to optimize energy consumption and reduce costs in real-time.</p>
+                        <div class="flex gap-4">
+                            <a href="https://ecoinn.vercel.app/" target="_blank" class="px-6 py-2 bg-purple-600 rounded-lg text-sm font-semibold flex items-center">
+                                <i data-lucide="external-link" class="mr-2 w-4"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass rounded-3xl overflow-hidden group" data-aos="fade-up">
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold">AI Food Chatbot</h3>
+                            <span class="text-xs px-2 py-1 bg-yellow-500/20 text-yellow-500 rounded">In Progress</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6">Building an NLP-driven ordering system with conversational intelligence.</p>
+                        <button disabled class="px-6 py-2 glass opacity-50 cursor-not-allowed text-sm rounded-lg">Coming Soon</button>
+                    </div>
+                </div>
+
+                <div class="glass rounded-3xl overflow-hidden group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3">Interactive Birthday Web</h3>
+                        <p class="text-gray-400 text-sm mb-6">Highly responsive and animated UI/UX project focused on smooth transitions.</p>
+                        <a href="https://github.com/Zeelan18/marketHBD" class="text-blue-400 hover:underline flex items-center">
+                            Source Code <i data-lucide="arrow-up-right" class="ml-1 w-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-[#050505]">
+        <div class="max-w-5xl mx-auto glass rounded-3xl p-8 border-blue-500/20 shadow-[0_0_50px_rgba(59,130,246,0.1)]">
+            <div class="flex items-center gap-2 mb-6">
+                <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                <span class="text-xs text-gray-500 ml-4 font-mono">energy-optimizer-v1.0.exe</span>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-bold font-heading">Energy Intelligence Preview</h3>
+                    <p class="text-gray-400 text-sm">Visualizing real-time microgrid load balancing using simulated AI weights.</p>
+                    <div class="space-y-3">
+                        <div class="h-2 w-full bg-gray-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-blue-500 w-3/4 animate-pulse"></div>
+                        </div>
+                        <div class="h-2 w-full bg-gray-800 rounded-full overflow-hidden">
+                            <div class="h-full bg-purple-500 w-1/2 animate-pulse"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-black/50 p-6 rounded-xl font-mono text-sm text-green-400 border border-white/5">
+                    <p>> AI Model: Initializing...</p>
+                    <p>> Analyzing grid patterns...</p>
+                    <p class="text-blue-400">> Optimization complete: +24% efficiency</p>
+                    <p>> Current status: <span class="animate-pulse">Active</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-3xl font-bold font-heading mb-10 flex items-center">
+                    <i data-lucide="award" class="mr-4 text-blue-500"></i> Milestones
+                </h2>
+                <div class="space-y-6">
+                    <div class="flex gap-4 p-4 glass rounded-xl">
+                        <div class="text-blue-400 font-bold">🥇</div>
+                        <div>
+                            <p class="font-bold">1st Place – NORMX Database Competition</p>
+                            <p class="text-sm text-gray-500">Superior database design and query optimization.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-4 glass rounded-xl">
+                        <div class="text-blue-400 font-bold">🚀</div>
+                        <div>
+                            <p class="font-bold">Smart India Hackathon Participant</p>
+                            <p class="text-sm text-gray-500">Developing solutions for national-scale problems.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-4 glass rounded-xl">
+                        <div class="text-blue-400 font-bold">🌐</div>
+                        <div>
+                            <p class="font-bold">CSE Dept Website Lead</p>
+                            <p class="text-sm text-gray-500">Architected the digital face of our department.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold font-heading mb-10 flex items-center">
+                    <i data-lucide="graduation-cap" class="mr-4 text-purple-500"></i> Education
+                </h2>
+                <div class="glass p-8 rounded-2xl border-purple-500/20">
+                    <h3 class="text-xl font-bold">B.E. Computer Science Engineering</h3>
+                    <p class="text-purple-400 mb-4">CGPA: 8.84</p>
+                    <hr class="border-white/5 my-4">
+                    <h3 class="text-xl font-bold">Class XII – School Rank</h3>
+                    <p class="text-purple-400">92.5% Score</p>
+                    <p class="text-sm text-gray-500 mt-2 italic">District Rank 1 – Periyar Quiz</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 relative">
+        <div class="max-w-5xl mx-auto glass p-12 rounded-[40px] relative z-10">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold font-heading mb-6">Let's build something <span class="text-blue-500">extraordinary.</span></h2>
+                    <p class="text-gray-400 mb-10">Ready to collaborate on product-focused apps, AI automation, or strategic full-stack systems.</p>
+                    <div class="space-y-6">
+                        <a href="mailto:izeelan185@gmail.com" class="flex items-center gap-4 text-gray-300 hover:text-blue-400 transition">
+                            <i data-lucide="mail" class="w-6 h-6"></i> izeelan185@gmail.com
+                        </a>
+                        <a href="tel:+917010100052" class="flex items-center gap-4 text-gray-300 hover:text-blue-400 transition">
+                            <i data-lucide="phone" class="w-6 h-6"></i> +91 7010100052
+                        </a>
+                        <p class="flex items-center gap-4 text-gray-300">
+                            <i data-lucide="map-pin" class="w-6 h-6"></i> Tirupathur, Tamil Nadu
+                        </p>
+                    </div>
+                </div>
+                <form id="contactForm" class="space-y-4">
+                    <label class="sr-only" for="contactName">Name</label>
+                    <input id="contactName" name="name" type="text" placeholder="Your Name" required class="w-full px-6 py-4 glass rounded-xl focus:outline-none focus:border-blue-500 transition" />
+                    <label class="sr-only" for="contactEmail">Email</label>
+                    <input id="contactEmail" name="email" type="email" placeholder="Your Email" required class="w-full px-6 py-4 glass rounded-xl focus:outline-none focus:border-blue-500 transition" />
+                    <label class="sr-only" for="contactMessage">Message</label>
+                    <textarea id="contactMessage" name="message" rows="5" placeholder="Your Message" required class="w-full px-6 py-4 glass rounded-xl focus:outline-none focus:border-blue-500 transition"></textarea>
+                    <button type="submit" class="w-full py-4 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl font-bold hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] transition">
+                        Send Message
+                    </button>
+                    <p class="text-gray-400 text-sm">This form opens your email client with a ready-to-send message to <strong>izeelan185@gmail.com</strong>.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-500 text-sm border-t border-white/5">
+        <p>© 2026 Zeelan I. Designed for Impact.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Initialize AOS
+        AOS.init({ duration: 1000, once: true });
+
+        // Cursor Glow Effect
+        const cursorGlow = document.getElementById('cursorGlow');
+        document.addEventListener('mousemove', (e) => {
+            cursorGlow.style.left = e.clientX + 'px';
+            cursorGlow.style.top = e.clientY + 'px';
+        });
+
+        // Typewriter Effect
+        const phrases = [
+            "I build scalable web applications",
+            "I design AI-driven systems",
+            "I turn data into insights"
+        ];
+        let i = 0;
+        let j = 0;
+        let isDeleting = false;
+        let speed = 100;
+
+        function type() {
+            const display = document.getElementById('typewriter-text');
+            if (i < phrases.length) {
+                if (!isDeleting && j <= phrases[i].length) {
+                    display.innerHTML = phrases[i].substring(0, j);
+                    j++;
+                    speed = 100;
+                }
+                if (isDeleting && j <= phrases[i].length) {
+                    display.innerHTML = phrases[i].substring(0, j);
+                    j--;
+                    speed = 50;
+                }
+                if (j == phrases[i].length) {
+                    isDeleting = true;
+                    speed = 2000;
+                }
+                if (isDeleting && j === 0) {
+                    isDeleting = false;
+                    i++;
+                    if (i == phrases.length) i = 0;
+                }
+            }
+            setTimeout(type, speed);
+        }
+        document.addEventListener('DOMContentLoaded', type);
+
+        // Scroll Progress + active nav highlighting
+        const progressBar = document.getElementById('progressBar');
+        const sectionLinks = document.querySelectorAll('nav a[href^="#"]');
+        const sections = document.querySelectorAll('section[id]');
+
+        function updateScrollProgress() {
+            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+            progressBar.style.width = scrolled + '%';
+        }
+
+        function updateActiveNav() {
+            const checkpoint = window.scrollY + window.innerHeight * 0.3;
+            sections.forEach(section => {
+                const top = section.offsetTop;
+                const bottom = top + section.offsetHeight;
+                const id = section.getAttribute('id');
+                const link = document.querySelector(`nav a[href="#${id}"]`);
+                if (link) {
+                    link.classList.toggle('text-blue-400', checkpoint >= top && checkpoint < bottom);
+                }
+            });
+        }
+
+        window.addEventListener('scroll', () => {
+            updateScrollProgress();
+            updateActiveNav();
+        });
+        updateActiveNav();
+
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', event => {
+            event.preventDefault();
+            const name = document.getElementById('contactName').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const message = document.getElementById('contactMessage').value.trim();
+
+            if (!name || !email || !message) {
+                alert('Please complete all fields before sending your message.');
+                return;
+            }
+
+            const subject = encodeURIComponent(`Portfolio inquiry from ${name}`);
+            const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}\n\nContact: +91 7010100052`);
+            const mailtoLink = `mailto:izeelan185@gmail.com?subject=${subject}&body=${body}`;
+
+            const submitButton = contactForm.querySelector('button[type="submit"]');
+            submitButton.disabled = true;
+            submitButton.textContent = 'Opening email client...';
+            submitButton.classList.add('opacity-80');
+
+            window.location.href = mailtoLink;
+            setTimeout(() => {
+                submitButton.disabled = false;
+                submitButton.textContent = 'Send Message';
+                submitButton.classList.remove('opacity-80');
+            }, 1200);
+        });
+    </script>
+</body>
+</html>
